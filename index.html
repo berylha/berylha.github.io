@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css?v=6">
 
     <script src="https://kit.fontawesome.com/3040b6fc20.js" crossorigin="anonymous"></script>
 </head>
@@ -104,40 +104,71 @@
             <h2 class="section-title">Publications</h2>
             <div class="line-dec"></div>
 
-            <div id="tab1" role="tabpanel" aria-labelledby="tab1-button">
-                <button type="button" class="project-thumb" data-dialog="paper1" aria-label="More about this paper">
+            <!--
+              HOW TO ADD A PAPER: copy one <article class="pub">...</article> block and
+              paste it at the top (newest first). Delete the Code/Data buttons a paper
+              doesn't have. "Summary" opens the matching pop-up further down the page
+              (data-dialog="paper5" opens <dialog id="paper5">); remove that button if
+              you don't write a summary.
+            -->
+            <article class="pub">
+                <button type="button" class="pub-thumb" data-dialog="paper1" aria-label="Summary of this paper">
                     <img src="img/Mdist_horizontal.png" alt="" loading="lazy" width="2400" height="664">
                 </button>
-                <p class="project-caption">The mass distribution of stars stripped in binaries: The effect of metallicity (<a href="https://ui.adsabs.harvard.edu/abs/2025A%26A...697A.239H/abstract">Hovis-Afflerbach et al. 2025</a>)</p>
-            </div>
-
-            <div id="tab2" role="tabpanel" aria-labelledby="tab2-button" hidden>
-                <button type="button" class="project-thumb" data-dialog="paper2" aria-label="More about this paper">
-                    <img src="img/zphot_tsne.png" alt="" loading="lazy" width="1304" height="573">
-                </button>
-                <p class="project-caption">Identifying and Repairing Catastrophic Errors in Galaxy Properties Using Dimensionality Reduction (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...908..148H/abstract">Hovis-Afflerbach et al. 2021</a>)</p>
-            </div>
-
-            <div id="tab3" role="tabpanel" aria-labelledby="tab3-button" hidden>
-                <button type="button" class="project-thumb" data-dialog="paper3" aria-label="More about this paper">
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://scixplorer.org/abs/2025A%26A...697A.239H/abstract">The mass distribution of stars stripped in binaries: The effect of metallicity</a></h3>
+                    <p class="pub-cite"><em>Hovis-Afflerbach, B.</em>, Götberg, Y., Schootemeijer, A., Klencki, J., Strom, A. L., Ludwig, B. A., Drout, M. R., 2025, A&amp;A, 697, A239</p>
+                    <div class="pub-links">
+                        <a class="pub-button pub-button-main" href="https://scixplorer.org/abs/2025A%26A...697A.239H/abstract">Paper</a>
+                        <a class="pub-button" href="https://github.com/berylha/stripped-star-distribution">Code</a>
+                        <a class="pub-button" href="https://zenodo.org/records/14811517">Data</a>
+                        <button type="button" class="pub-button" data-dialog="paper1">Summary</button>
+                    </div>
+                </div>
+            </article>
+            <article class="pub">
+                <button type="button" class="pub-thumb" data-dialog="paper3" aria-label="Summary of this paper">
                     <img src="img/persistence.png" alt="" loading="lazy" width="1228" height="568">
                 </button>
-                <p class="project-caption">Partially Erupted Prominence Material as a Diagnostic of Coronal Mass Ejection Trajectory (<a href="https://ui.adsabs.harvard.edu/abs/2023SpWea..2103256H/abstract">Hovis-Afflerbach et al. 2023</a>)</p>
-            </div>
-
-            <div id="tab4" role="tabpanel" aria-labelledby="tab4-button" hidden>
-                <button type="button" class="project-thumb" data-dialog="paper4" aria-label="More about this paper">
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://scixplorer.org/abs/2023SpWea..2103256H/abstract">Partially Erupted Prominence Material as a Diagnostic of Coronal Mass Ejection Trajectory</a></h3>
+                    <p class="pub-cite"><em>Hovis-Afflerbach, B.</em>, Thompson, B. J., &amp; Mason, E. I., 2023, Space Weather, 21, e2022SW003256</p>
+                    <div class="pub-links">
+                        <a class="pub-button pub-button-main" href="https://scixplorer.org/abs/2023SpWea..2103256H/abstract">Paper</a>
+                        <a class="pub-button" href="https://github.com/berylha/persistence-mapping">Code</a>
+                        <button type="button" class="pub-button" data-dialog="paper3">Summary</button>
+                    </div>
+                </div>
+            </article>
+            <article class="pub">
+                <button type="button" class="pub-thumb" data-dialog="paper4" aria-label="Summary of this paper">
                     <video src="img/faculae.mp4" poster="img/faculae-poster.jpg" muted loop playsinline preload="none" width="1056" height="432"></video>
                 </button>
-                <p class="project-caption">Two New Methods for Counting and Tracking the Evolution of Polar Faculae (<a href="https://ui.adsabs.harvard.edu/abs/2022SoPh..297...48H/abstract">Hovis-Afflerbach &amp; Pesnell 2022</a>)</p>
-            </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://scixplorer.org/abs/2022SoPh..297...48H/abstract">Two New Methods for Counting and Tracking the Evolution of Polar Faculae</a></h3>
+                    <p class="pub-cite"><em>Hovis-Afflerbach, B.</em> &amp; Pesnell, W. D., 2022, Sol Phys, 297, 48</p>
+                    <div class="pub-links">
+                        <a class="pub-button pub-button-main" href="https://scixplorer.org/abs/2022SoPh..297...48H/abstract">Paper</a>
+                        <a class="pub-button" href="https://github.com/berylha/polar-faculae/">Code</a>
+                        <button type="button" class="pub-button" data-dialog="paper4">Summary</button>
+                    </div>
+                </div>
+            </article>
+            <article class="pub">
+                <button type="button" class="pub-thumb" data-dialog="paper2" aria-label="Summary of this paper">
+                    <img src="img/zphot_tsne.png" alt="" loading="lazy" width="1304" height="573">
+                </button>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://scixplorer.org/abs/2021ApJ...908..148H/abstract">Identifying and Repairing Catastrophic Errors in Galaxy Properties Using Dimensionality Reduction</a></h3>
+                    <p class="pub-cite"><em>Hovis-Afflerbach, B.</em>, Steinhardt, C. L., Masters, D., &amp; Salvato, M. 2021, ApJ, 908, 148</p>
+                    <div class="pub-links">
+                        <a class="pub-button pub-button-main" href="https://scixplorer.org/abs/2021ApJ...908..148H/abstract">Paper</a>
+                        <button type="button" class="pub-button" data-dialog="paper2">Summary</button>
+                    </div>
+                </div>
+            </article>
 
-            <ul class="tabs" role="tablist" aria-label="Research projects">
-                <li><button type="button" role="tab" id="tab1-button" aria-controls="tab1" aria-selected="true">Stripped star populations</button></li>
-                <li><button type="button" role="tab" id="tab2-button" aria-controls="tab2" aria-selected="false">Photometric redshifts</button></li>
-                <li><button type="button" role="tab" id="tab3-button" aria-controls="tab3" aria-selected="false">Solar prominence eruptions</button></li>
-                <li><button type="button" role="tab" id="tab4-button" aria-controls="tab4" aria-selected="false">Polar faculae</button></li>
-            </ul>
+            <p class="pub-more"><a class="primary-button" href="https://scixplorer.org/search?q=author%3A%22Hovis-Afflerbach%2C+Beryl%22&amp;sort=date+desc">All publications on SciX</a></p>
         </div>
     </section>
 
@@ -154,7 +185,7 @@
             <p>Stars stripped of their hydrogen-rich envelopes through binary interaction are thought to be responsible for both hydrogen-poor
             supernovae and the hard ionizing radiation observed in low-Z galaxies. A population of these stars was recently observed for the first time, but their prevalence remains unknown. In preparation for such measurements, we estimate the mass distribution of hot, stripped stars using a population synthesis code that interpolates over detailed single and binary stellar evolution tracks. We predict that for a constant star-formation rate of 1 Msun/yr and regardless of metallicity, a scalable model population contains ~30,000 stripped stars with mass Mstrip >1Msun and ~4,000 stripped stars that are suﬃciently massive to explode (Mstrip >2.6Msun). Below Mstrip = 5Msun, the distribution is metallicity-independent and can be described by a power law with the exponent alpha~-2. At higher masses and lower metallicity (Z = 0.002), the mass distribution exhibits a drop. This originates from the prediction, frequently seen in evolutionary models, that massive low-metallicity stars do not expand substantially until central helium burning or later and therefore cannot form long-lived stripped stars. With weaker line-driven winds at low metallicity, this suggests that neither binary interaction nor wind mass loss can eﬃciently strip massive stars at low metallicity. As a result, a “helium-star desert” emerges around Mstrip = 15 Msun at Z = 0.002, covering an increasingly large mass range with decreasing metallicity. We note that these high-mass stars are those that potentially boost a galaxy's He+-ionizing radiation and that participate in the formation of merging black holes. This "helium-star desert" therefore merits further study.</p>
             <p>The results of our population synthesis model runs can be downloaded <a href="https://zenodo.org/records/14811517">here</a> and the code to reproduce all of the results and figures in the paper can be found <a href="https://github.com/berylha/stripped-star-distribution">here</a>.</p>
-            <a class="primary-button" href="https://ui.adsabs.harvard.edu/abs/2025A%26A...697A.239H/abstract">Click here for the paper</a>
+            <a class="primary-button" href="https://scixplorer.org/abs/2025A%26A...697A.239H/abstract">Click here for the paper</a>
         </div>
     </dialog>
 
@@ -174,7 +205,7 @@
             </ol>
             <p>The t-SNE map showing the grouping can be seen in the figure above. For a handful of objects in each of three distinct regions in the t-SNE map, the spectral energy distribution (SED) shape is shown in the boxes at left. Objects grouped close together on the t-SNE map, which are in the same box at left, have similar SED shapes. By contrast, the SED shapes are different between these three distinct regions of the t-SNE map.</p>
             <p>This method consistently correctly identifies errors at a much higher rate than it misidentifies correct objects as errors.</p>
-            <a class="primary-button" href="https://ui.adsabs.harvard.edu/abs/2021ApJ...908..148H/abstract">Click here for the paper</a>
+            <a class="primary-button" href="https://scixplorer.org/abs/2021ApJ...908..148H/abstract">Click here for the paper</a>
         </div>
     </dialog>
 
@@ -186,7 +217,7 @@
             <p class="paper-authors"><em>Hovis-Afflerbach, B.</em>, Thompson, B. J., &amp; Mason, E. I., 2023, Space Weather, 21, e2022SW003256</p>
             <p>Coronal mass ejections (CMEs) are energetic releases of large-scale magnetic structures from the Sun. CMEs can have impacts on spacecraft and at Earth. This trajectory is typically assumed to be radial, but often the CME moves outward with some spatial offset from the source region where the eruption initially occurred. A CME is frequently accompanied by a prominence eruption, a movement of cool, dense material up into the corona that can be ejected or fall back down. We investigate eruptions in which some portion of the prominence material falls back to the Sun along field lines which have reconfigured in the eruption, rather than draining back to the source or escaping with the CME. Using a method called persistence mapping, 304 Å images from the Solar Dynamics Observatory (SDO), and coronagraph images from the Solar and Heliospheric Observatory, we measure and compare the offsets in latitude of 20 CMEs and their respective prominences with respect to the source region. The 20 events were chosen to sample over the first 10 years of the SDO mission. We find that the offsets are correlated. We find no difference between eruptions offset toward the equator or the poles, suggesting that the offset is a result of local changes in the eruptive field, rather than of the Sun's global magnetic field structure. These findings help us contextualize individual eruptions and highlight changes in the local magnetic field associated with the prominence eruption.</p>
             <p>As part of this work, I wrote an implementation of persistence mapping and time convolution mapping in Python. Persistence mapping is a tool for tracking the evolution of solar prominences (or other types of time-evolving phenomena). When a pixel reaches a maximum value, that value "persists" into subsequent frames until it is exceeded, resulting in a final image which traces out the full motion of the prominence. In time convolution mapping (shown in the figure above), each pixel is colored according to the time it reaches its maximum value. The code can be found <a href="https://github.com/berylha/persistence-mapping">here</a>.</p>
-            <a class="primary-button" href="https://ui.adsabs.harvard.edu/abs/2023SpWea..2103256H/abstract">Click here for the paper</a>
+            <a class="primary-button" href="https://scixplorer.org/abs/2023SpWea..2103256H/abstract">Click here for the paper</a>
         </div>
     </dialog>
 
@@ -202,7 +233,7 @@
             <p>In the second method, we overlay images of the progressive standard deviation with the HMI magnetogram to show the close relationship between the facular candidates and the magnetic field. The results of this method allow us to distinguish between motion due to the Sun's rotation and "proper motion" due to faculae moving across the Sun's surface, confirming that faculae participate in convective motions at the poles.</p>
             <p>Counts of polar faculae using both methods agree with previous counts in their variation with the solar cycle and the polar magnetic field. These methods can be extended to automate the identification and measurement of other properties of polar faculae, which would allow for daily measurements of all faculae since SDO began operation in 2010.</p>
             <p>The code for the second method can be found <a href="https://github.com/berylha/polar-faculae/">here</a>.</p>
-            <a class="primary-button" href="https://ui.adsabs.harvard.edu/abs/2022SoPh..297...48H/abstract">Click here for the paper</a>
+            <a class="primary-button" href="https://scixplorer.org/abs/2022SoPh..297...48H/abstract">Click here for the paper</a>
         </div>
     </dialog>
 
@@ -212,7 +243,7 @@
             <p><a href="mailto:beryl@u.northwestern.edu">beryl@u.northwestern.edu</a></p>
             <ul class="social">
                 <li><a href="mailto:beryl@u.northwestern.edu" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
-                <li><a href="https://ui.adsabs.harvard.edu/search/q=%20author%3A%22hovis-afflerbach%2C%20beryl%22&amp;sort=date%20desc%2C%20bibcode%20desc&amp;p_=0" aria-label="NASA ADS publications"><i class="ai ai-ads" aria-hidden="true"></i></a></li>
+                <li><a href="https://scixplorer.org/search?q=author%3A%22Hovis-Afflerbach%2C+Beryl%22&amp;sort=date+desc" aria-label="Publications on SciX"><i class="fa-solid fa-book-open" aria-hidden="true"></i></a></li>
                 <li><a href="https://orcid.org/0000-0002-9967-2725" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>
                 <li><a href="https://github.com/berylha" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
                 <li><a href="https://bsky.app/profile/berylha.bsky.social" aria-label="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a></li>
@@ -221,6 +252,6 @@
         </div>
     </footer>
 
-    <script src="js/main.js?v=2"></script>
+    <script src="js/main.js?v=3"></script>
 </body>
 </html>

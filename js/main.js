@@ -28,25 +28,23 @@
   window.addEventListener('resize', updateActiveNav);
   updateActiveNav();
 
-  // Research tabs
-  var tabs = document.querySelectorAll('.tabs [role="tab"]');
-  tabs.forEach(function (tab) {
-    tab.addEventListener('click', function () {
-      tabs.forEach(function (t) {
-        var selected = t === tab;
-        t.setAttribute('aria-selected', selected);
-        var panel = document.getElementById(t.getAttribute('aria-controls'));
-        panel.hidden = !selected;
-        playVideos(panel, selected);
-      });
-    });
-  });
-
   // Videos only load and play while they are visible, to save mobile data
   function playVideos(container, play) {
     container.querySelectorAll('video').forEach(function (v) {
       if (play) v.play().catch(function () {});
       else v.pause();
+    });
+  }
+
+  // Thumbnail videos play only while scrolled into view
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        playVideos(entry.target, entry.isIntersecting);
+      });
+    });
+    document.querySelectorAll('.pub-thumb').forEach(function (thumb) {
+      if (thumb.querySelector('video')) observer.observe(thumb);
     });
   }
 
